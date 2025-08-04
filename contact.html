@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css'>
+</head>
+<body>
+    <!-- HEADER --> <!-- HEADER --> <!-- HEADER -->
+    <header class="header">
+        <a href="#"><img src="./Images/logo.png" alt="logo"></a>
+        <div class="navMenu" id="navMenu">
+            <i class='bx bx-window-close' onclick="closeMenu()"></i>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <i class='bx  bx-menu' onclick="openMenu()"></i> 
+    </header>
+    
+    <!-- SUB-HEADER SECTION --> <!-- SUB-HEADER SECTION -->
+     <section class="sub-header" id="sub-header">
+        <h1>Contact <span>Me!</span></h1>
+     </section>
+
+    <!-- CONTACT SECTION --> <!-- CONTACT SECTION --> <!-- CONTACT SECTION -->
+     <section class="map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d504228.0376163689!2d6.7347059734375!3d9.129023400000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x104dd98ecac2618b%3A0x848e4289b2b31d37!2sHoliness%20Revival%20Movement%20Worldwide%20Kubwa!5e0!3m2!1sen!2sng!4v1754322990146!5m2!1sen!2sng" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+     </section>
+     <section class="contact" id="contact">
+        <div class="contact-text">
+            <h4 class="dot">Whatever your content may be...</h4>
+            <p>Having introduced myself and have you peruse my portfolio, if you are ready to book a session with me, or are looking to make enquirires as to how my services work, do not hesitate to reach out. You can reach me via:</p>
+            <div class="list">
+                <li><a href="#">+2349037340511</a></li>
+                <li><a href="#">isiakatoyeeb@gmail.com</a></li>
+                <li><a href="#">Like, Share, & Subscribe!</a></li>
+            </div>
+            <div class="icons">
+                <a href="#"><i class='bx bxl-facebook'></i></a>
+                <a href="#"><i class='bx bxl-twitter'></i></a>
+                <a href="#"><i class='bx bxl-instagram-alt'></i></a>
+                <a href="#"><i class='bx bxl-youtube'></i></a>
+            </div>
+        </div>
+        <div class="contact-form">
+            <form action="">
+                <input type="name" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <input type="number" placeholder="Your Mobile Number" required>
+                <textarea name="" id="" cols="35" rows="10" placeholder="How Can I Help You?"></textarea>
+                <input type="submit" value="Send Message" class="submit">
+            </form>
+        </div>
+     </section>
+     
+     <!-- FOOTER --> <!-- FOOTER --> <!-- FOOTER -->
+     <footer class="footer">
+        <div class="attribution">
+            <p>Cinematic Video Edits With <i class='bx bx-heart'></i> By Toyeeb Isiaka</p>
+        </div>
+        <div class="move-up">
+            <a href="#sub-header"><i class='bx bx-up-arrow-alt'></i></a>
+        </div>
+     </footer>
+
+     <!-- JS for Toggle Menu --> <!-- JS for Toggle Menu -->
+      <script>
+        var navMenu = document.getElementById("navMenu");
+
+        function openMenu() {
+            navMenu.style.right = "0";
+        }
+
+        function closeMenu() {
+            navMenu.style.right = "-200px";
+        }
+      </script>
+</body>
+</html>

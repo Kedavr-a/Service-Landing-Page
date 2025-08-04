@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css'>
+</head>
+<body>
+    <!-- HEADER --> <!-- HEADER --> <!-- HEADER -->
+    <header class="header">
+        <a href="#"><img src="./Images/logo.png" alt="logo"></a>
+        <div class="navMenu" id="navMenu">
+            <i class='bx bx-window-close' onclick="closeMenu()"></i>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <i class='bx  bx-menu' onclick="openMenu()"></i> 
+    </header>
+    
+    <!-- SUB-HEADER SECTION --> <!-- SUB-HEADER SECTION -->
+     <section class="sub-header" id="sub-header">
+        <h1><span>My</span> Services</h1>
+     </section>
+
+    <!-- SERVICES SECTION --> <!-- SERVICES SECTION --> <!-- SERVICES SECTION -->
+    <section class="services" id="services">
+        <div class="text-title">
+            <h2><span>What I</span> Do</h2>
+        </div>
+        <div class="services-content">
+            <div class="box">
+                <div class="icons">
+                    <i class='bx bx-camera'></i>
+                </div>
+                <h3>Video Coverage</h3>
+                <p>Be it a movie, an event, a concept, or just an idea, I can bring any idea to life by meticulously planning and eventually shooting raw footages and make them ready for post production.</p>
+                <a href="#" class="btn">Start a Project</a>
+            </div>
+            
+            <div class="box">
+                <div class="icons">
+                    <i class='bx bx-menu'></i>
+                </div>
+                <h3>Video Editing</h3>
+                <p>Wheher I shot the video(s) or not, I can work my magic on any raw footage and transform it into a stunning cinematic masterpiece; this includes graphics, effects, and or captioning.</p>
+                <a href="#" class="btn">Start a Project</a>
+            </div>
+            
+            <div class="box">
+                <div class="icons">
+                    <i class='bx bx-pen'></i>
+                </div>
+                <h3>Captioning</h3>
+                <p>Captions are a whole nother level to video editing. Be it a movie, a vlog, a documentary, or what have you, I can create accurate captions for any kind of video concept.</p>
+                <a href="#" class="btn">Start a Project</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="others">
+        <div class="sub-text-title">
+            <h2>Other <span>Service</span></h2>
+        </div>
+        <div class="others-img">
+            <img src="./Images/bg - Copy.png" alt="Logo">
+            <span class="circle-spin"></span>
+        </div>
+        <div class="others-text">
+            <h3><span>Video Editing</span> Training</h3>
+            <p>Do you, your spouse, your kid(s), or anyone in particular want to learn the artistic art of video editing? You've come to the right place; search no more. With me, one would learn how to use the basics and fundamentals of Adobe Premiere Pro and Inshot to stylisically edit footages to the taste of clients. At the end of the training, my students will be able to confidently and independently craft mind-blowing visuals that appeal to not just their clients, but prospective clients, thereby securing their own spaces in the digital world.</p>
+        </div>
+        <div>
+            <a href="#" class="btn">Enrol Now</a>
+        </div>
+    </section>
+     
+
+
+     <!-- FOOTER --> <!-- FOOTER --> <!-- FOOTER -->
+     <footer class="footer">
+        <div class="attribution">
+            <p>Cinematic Video Edits With <i class='bx bx-heart'></i> By Toyeeb Isiaka</p>
+        </div>
+        <div class="move-up">
+            <a href="#sub-header"><i class='bx bx-up-arrow-alt'></i></a>
+        </div>
+     </footer>
+
+     <!-- JS for Toggle Menu --> <!-- JS for Toggle Menu -->
+      <script>
+        var navMenu = document.getElementById("navMenu");
+
+        function openMenu() {
+            navMenu.style.right = "0";
+        }
+
+        function closeMenu() {
+            navMenu.style.right = "-200px";
+        }
+      </script>
+</body>
+</html>

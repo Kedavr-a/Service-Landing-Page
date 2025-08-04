@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css'>
+</head>
+<body>
+    <!-- HEADER --> <!-- HEADER --> <!-- HEADER -->
+    <header class="header">
+        <a href="#"><img src="./Images/logo.png" alt="logo"></a>
+        <div class="navMenu" id="navMenu">
+            <i class='bx bx-window-close' onclick="closeMenu()"></i>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <i class='bx  bx-menu' onclick="openMenu()"></i> 
+    </header>
+    
+    <!-- SUB-HEADER SECTION --> <!-- SUB-HEADER SECTION -->
+     <section class="sub-header" id="sub-header">
+        <h1>About <span>Me</span></h1>
+     </section>
+
+    <!-- ABOUT SECTION --> <!-- ABOUT SECTION --> <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="./Images/about-me.png" alt="About Me">
+        </div>
+        <div class="about-text">
+            <h4><span>I'm a </span>Video Editor</h4>
+            <p>I am a graduate of English who has taught the English Language for about three years, and I am now into content creation and video editing.<br><br>My hobbies include: reading, playing games, cooking, and travelling. I am currently learning how to create websites using html and css to further broaden my skills, remain relevant, and increase my chances of survival at a fast-paced global, digital world.<br><br>My journey as a video editor didn't start out as simple as: 'Take 1, Take 2, and Action!' It all started in the university, where I met a bunch of friends (just after I was introduced to acting on stage) who 'enticed' me with the thriller of a series they were involved in. I was blown, and that began my journey as a filmmaker, an actor, and a video editor.</p>
+            <a href="#" class="btn">Let's Talk</a>
+        </div>
+    </section>
+
+    <section class="others" id="others">
+        <div class="sub-text-title">
+            <h2>Why <span>Me?</span></h2>
+        </div>
+        <div class="others-img">
+            <img src="./Images/logo.png" alt="Logo">
+            <span class="circle-spin"></span>
+        </div>
+        <div class="others-text">
+            <h3><span>As</span> a Video Editor,</h3>
+            <p>
+                - I bring your imaginations to life through compelling visuals and storytelling.<br><br>
+                - I understand that diversity is the core of the humans and by extension, each client's needs are met with individual methodology.<br><br>
+                - I connect that dot between reality and imagination.
+            </p>
+        </div>
+        <div>
+            <a href="#" class="btn">Hire Me</a>
+        </div>
+    </section>
+     
+     <!-- FOOTER --> <!-- FOOTER --> <!-- FOOTER -->
+     <footer class="footer">
+        <div class="attribution">
+            <p>Cinematic Video Edits With <i class='bx bx-heart'></i> By Toyeeb Isiaka</p>
+        </div>
+        <div class="move-up">
+            <a href="#sub-header"><i class='bx bx-up-arrow-alt'></i></a>
+        </div>
+     </footer>
+
+     <!-- JS for Toggle Menu --> <!-- JS for Toggle Menu -->
+      <script>
+        var navMenu = document.getElementById("navMenu");
+
+        function openMenu() {
+            navMenu.style.right = "0";
+        }
+
+        function closeMenu() {
+            navMenu.style.right = "-200px";
+        }
+      </script>
+</body>
+</html>
